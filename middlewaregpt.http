@@ -1,0 +1,6 @@
+@middlewaregpt_HostAddress = http://localhost:5143
+
+GET {{middlewaregpt_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
